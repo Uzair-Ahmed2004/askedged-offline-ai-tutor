@@ -1,10 +1,10 @@
-# AskEdged (Luma AI) — Offline AI STEM Tutor
+# AskEdged — Offline AI STEM Tutor
 
 **AskEdged** is an offline, privacy-first AI STEM tutor designed to run completely without internet access or paid APIs on low-cost edge hardware (**Raspberry Pi 5**). Built as a Final Year Project, it combines **knowledge distillation**, **QLoRA fine-tuning**, **4-bit quantization**, and **UI-layer English-to-Urdu localization** into a fast local web application.
 
 ## Architecture & Pipeline
 1. **Knowledge Distillation (Teacher → Student)**
-   * Uses **Alin1.0-8b** as the teacher model to transfer structured reasoning to compact student Small Language Models (SLMs) such as **Qwen2.5-1.5B-Instruct**, **Llama 3.2-1B**, and **TinyLlama**.
+   * Uses **Alif1.0-8b** as the teacher model to transfer structured reasoning to compact student Small Language Models (SLMs) such as **Qwen2.5-1.5B-Instruct**, **Llama 3.2-1B**, and **TinyLlama**.
 2. **QLoRA Fine-Tuning**
    * Parameter-efficient fine-tuning on curated STEM datasets: **ScienceQA**, **AI2 ARC**, and **GSM8K**.
    * Converted MCQ-style items into clean Q&A formats to reduce option-based hallucinations and improve school-grade reasoning.
